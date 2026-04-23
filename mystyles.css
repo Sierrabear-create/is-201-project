@@ -1,0 +1,55 @@
+/* Font Family */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333; 
+    text-align: center;
+}
+
+
+h1, h2 {
+    color: #2c3e50; 
+    text-align: center;
+}
+
+
+.content-box {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px auto;
+    width: 80%; 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Tableau */
+.tableau-container {
+    margin-top: 30px;
+    padding: 10px;
+    border-top: 2px solid #2c3e50;
+    display: flex;
+    justify-content: center; /* Centers the interactive content inside */
+    width: 100%;
+    overflow-x: auto; /* Adds a scrollbar if the graph is truly massive */
+}
+ul {
+    display: inline-block;
+    text-align: left;
+    list-style-position: inside; /* This moves the dot INSIDE the text box so they don't overlap */
+    padding: 0;
+    margin: 10px auto;
+}
+li {
+    margin-bottom: 8px; /* This adds a tiny bit of breathing room between items */
+}
+
+/* This ensures the container holding the list knows to center its contents */
+.content-box {
+    text-align: center; 
+}
+iframe {
+    display: block;
+    margin: 20px auto; /* Centers the block horizontally */
+    max-width: 100%;   /* Ensures it doesn't overflow on small screens */
+}
